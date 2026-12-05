@@ -2,6 +2,9 @@
 
 A JavaFX desktop application for managing hotel operations, including guest registration, suite reservations, concierge staff, guest experience folios, and analytics reporting.
 
+<img width="1273" height="795" alt="image" src="https://github.com/user-attachments/assets/5a53a6d8-bdfb-4a23-8b32-9e73676b4971" />
+
+
 ---
 
 ## Features
